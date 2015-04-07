@@ -67,7 +67,7 @@ It would tell you in the log, wand which lines needed to be fixed:
 
 Note that the empty line is ignored.
 
-In the Server Gui, you can use these by typing `roaming-[THE_NAME]` or `roaming-[THE_NAME]:port'. For the minecade sever, you would type `roaming-minecade`. If you wanted to connect to port 25579 on the minecade server you can type `roaming-minecade:25579`
+In the Server Gui, you can use these by typing `roaming-[THE_NAME]` or `roaming-[THE_NAME]:port`. For the minecade sever, you would type `roaming-minecade`. If you wanted to connect to port 25579 on the minecade server you can type `roaming-minecade:25579`
 
 ## Better Potions
 
